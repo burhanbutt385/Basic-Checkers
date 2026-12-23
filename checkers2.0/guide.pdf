@@ -1,0 +1,977 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R ] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 7414 >>
+stream
+q
+0.106 0.212 0.365 rg
+52.00 626.00 508.00 112.00 re
+f
+Q
+BT /F2 20.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 70.00 704.00 Tm (Checkers AI - Complete Code Guide) Tj ET
+BT /F3 11.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 70.00 680.00 Tm (Every file, every function, and every algorithm explained in plain English) Tj ET
+q 0.70 w 0.350 0.500 0.700 RG 70.00 666.00 m 542.00 666.00 l S Q
+BT /F1 9.5 Tf 0.880 0.920 0.960 rg 1 0 0 1 70.00 646.00 Tm (AI Lab Project  |  Group: 2025-S-SE-57, 2025-S-SE-80, 2025-S-SE-81, 2025-S-SE-91  |  Pure Python 3) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 590.00 Tm (Big Picture: How the 4 Python Files Work Together) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 586.00 m 560.00 586.00 l S Q
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 567.80 Tm (Think of this whole Checkers program like a sports match with four people doing four completely separate) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 553.30 Tm (jobs. Keeping each job in its own small file makes the code easy to read, test, and explain during a viva:) Tj ET
+q
+0.133 0.251 0.420 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 520.00 504.00 23.00 re
+B
+Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 58.00 529.80 Tm (File) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 130.00 543.00 m 130.00 520.00 l S Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 136.00 529.80 Tm (Role \(Analogy\)) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 222.00 543.00 m 222.00 520.00 l S Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 228.00 529.80 Tm (What It Actually Does) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 428.00 543.00 m 428.00 520.00 l S Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 434.00 529.80 Tm (Algorithms Inside) Tj ET
+q
+1.000 1.000 1.000 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 484.00 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 506.80 Tm (game.py) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 130.00 520.00 m 130.00 484.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 136.00 506.80 Tm (The Referee) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 222.00 520.00 m 222.00 484.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 506.80 Tm (Knows the board, legal moves, forced jumps,) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 493.80 Tm (kings, and who won.) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 428.00 520.00 m 428.00 484.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 506.80 Tm (DFS \(multi-jump chains\)) Tj ET
+q
+0.965 0.975 0.990 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 448.00 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 470.80 Tm (ai.py) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 130.00 484.00 m 130.00 448.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 136.00 470.80 Tm (The Brain) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 222.00 484.00 m 222.00 448.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 470.80 Tm (Looks ahead to pick the smartest move and) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 457.80 Tm (finds safe paths.) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 428.00 484.00 m 428.00 448.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 470.80 Tm (Minimax, Alpha-Beta) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 457.80 Tm (Pruning, A* Search) Tj ET
+q
+1.000 1.000 1.000 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 412.00 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 434.80 Tm (app.py) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 130.00 448.00 m 130.00 412.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 136.00 434.80 Tm (The Face \(GUI\)) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 222.00 448.00 m 222.00 412.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 434.80 Tm (Draws the board in a window, takes your) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 421.80 Tm (clicks, and shows hints.) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 428.00 448.00 m 428.00 412.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 434.80 Tm (Calls ai.py and game.py) Tj ET
+q
+0.965 0.975 0.990 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 376.00 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 398.80 Tm (evaluate.py) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 130.00 412.00 m 130.00 376.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 136.00 398.80 Tm (The Report Card) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 222.00 412.00 m 222.00 376.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 398.80 Tm (Tests the rules and runs AI vs AI matches to) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 228.00 385.80 Tm (measure speed & wins.) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 428.00 412.00 m 428.00 376.00 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 398.80 Tm (Tests & benchmarks all 3) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 434.00 385.80 Tm (above) Tj ET
+q
+0.940 0.970 1.000 rg
+52.00 255.20 508.00 112.80 re
+f
+Q
+q
+0.140 0.400 0.680 rg
+52.00 255.20 3.50 112.80 re
+f
+Q
+BT /F2 10.0 Tf 0.140 0.400 0.680 rg 1 0 0 1 64.00 352.00 Tm (What happens during ONE turn when you play?) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 336.00 Tm (1\) You click a Red piece in app.py. 2\) app.py asks game.py for every legal move and draws green target) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 322.20 Tm (dots. 3\) You click a green dot -> game.py builds the new board after your move. 4\) app.py waits 120 ms so) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 308.40 Tm (your move appears on screen, then asks ai.py \(choose_move\) for Black's best reply. 5\) ai.py uses A* to) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 294.60 Tm (sort promising moves first, runs Minimax with Alpha-Beta Pruning to look ahead, and scores bottom boards) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 280.80 Tm (with evaluate\(\). 6\) app.py applies Black's reply and prints how many boards were checked and how fast it) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 267.00 Tm (was.) Tj ET
+q
+0.133 0.251 0.420 rg
+52.00 197.20 508.00 44.00 re
+f
+Q
+BT /F2 13.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 223.20 Tm (FILE 1  |  game.py - The Referee \(Checkers Rules Engine\)) Tj ET
+BT /F3 9.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 64.00 207.20 Tm (112 lines  |  Zero imports  |  Pure 8x8 American Draughts rules) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 177.00 Tm (game.py does not know anything about AI or graphics. Its only job is enforcing the official rules of 8x8) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 162.50 Tm (Checkers honestly so neither the human nor the AI can ever cheat.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 132.20 Tm (How the Board and Moves Are Stored \(Constants, Lines 3-5\)) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 128.20 m 560.00 128.20 l S Q
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 110.00 Tm (Instead of complicated Piece objects, the board is just an 8x8 grid \(a list of 8 lists\) holding tiny numbers.) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 95.50 Tm (Using positive numbers for Red \(you\) and negative numbers for Black \(AI\) makes almost every check a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 81.00 Tm (one-liner:) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 1 of 10) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 6338 >>
+stream
+q
+0.960 0.965 0.970 rg
+0.50 w 0.840 0.860 0.890 RG
+52.00 652.80 508.00 85.20 re
+B
+Q
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 724.00 Tm (0  = empty square) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 711.80 Tm (+1 = RED man \(human, starts at bottom rows 5-7, moves UP toward row 0\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 699.60 Tm (+2 = RED king \(human king, moves all 4 diagonal directions\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 687.40 Tm (-1 = BLACK man \(AI, starts at top rows 0-2, moves DOWN toward row 7\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 675.20 Tm (-2 = BLACK king \(AI king, moves all 4 diagonal directions\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 663.00 Tm (DRAW_PLY_LIMIT = 80   # 40 moves/side \(80 half-turns\) with no capture or pawn move = Draw) Tj ET
+q
+0.940 0.970 1.000 rg
+52.00 559.60 508.00 85.20 re
+f
+Q
+q
+0.140 0.400 0.680 rg
+52.00 559.60 3.50 85.20 re
+f
+Q
+BT /F2 10.0 Tf 0.140 0.400 0.680 rg 1 0 0 1 64.00 628.80 Tm (Smart Math Trick Used Everywhere in game.py & ai.py) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 612.80 Tm (Because Red is positive \(+1/+2\) and Black is negative \(-1/-2\): multiplying piece * player is POSITIVE if) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 599.00 Tm (the piece is yours, NEGATIVE if it belongs to the enemy, and ZERO if the square is empty! And flipping) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 585.20 Tm (turns is just -player \(turning +1 into -1 and -1 back into +1\). A move is stored as \(path, captured\) -- for) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 571.40 Tm (example, a double jump looks like \( \(\(6,1\), \(4,3\), \(2,5\)\), \(\(5,2\), \(3,4\)\) \).) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 531.60 Tm (Every Function in game.py Explained) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 527.60 m 560.00 527.60 l S Q
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 494.60 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 501.10 Tm (initial_board\(\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 475.58 501.60 Tm (game.py: lines 8-18) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 477.40 Tm (Creates an empty 8x8 grid of zeros, then places 12 Black pieces on rows 0, 1, 2 and 12 Red pieces on rows 5,) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 462.90 Tm (6, 7. It only puts pieces on dark squares using the checkerboard rule: \(row + col\) % 2 == 1. That leaves the) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 448.40 Tm (middle two rows \(3 and 4\) empty, just like a real wooden board.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 413.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 419.60 Tm (clone_board\(board\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.91 420.10 Tm (game.py: lines 21-22) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 395.90 Tm (Returns [row[:] for row in board], making a fresh copy of all 8 rows. Why? When the AI tests thousands of) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 381.40 Tm ('what-if' future moves in its head, modifying the real board directly would corrupt the live game. Cloning) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 366.90 Tm (guarantees every test move happens on its own scratchpad.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 331.60 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 338.10 Tm (in_bounds\(r, c\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 468.78 338.60 Tm (game.py: lines 25-26) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 314.40 Tm (Returns True if both row r and column c are between 0 and 7. Used before every move or jump check so a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 299.90 Tm (piece near the border never tries to step to row -1 or column 8 and crash Python.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 264.60 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 271.10 Tm (piece_dirs\(piece\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 468.78 271.60 Tm (game.py: lines 29-33) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 247.40 Tm (Tells you which diagonal directions a piece is allowed to walk. If abs\(piece\) == 2 \(a King\), it returns all four) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 232.90 Tm (diagonals: up-left \(-1,-1\), up-right \(-1,+1\), down-left \(+1,-1\), down-right \(+1,+1\). Otherwise it is a regular piece:) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 218.40 Tm (Red \(+1\) moves up \(dr = -1\) and Black \(-1\) moves down \(dr = +1\).) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 183.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 189.60 Tm (promotion_row\(player\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 468.78 190.10 Tm (game.py: lines 36-37) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 165.90 Tm (Returns row 0 for Red \(top edge of the board\) and row 7 for Black \(bottom edge\). Reaching this row turns a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 151.40 Tm (regular piece into a King.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 116.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 122.60 Tm (_jump_chains\(board, r, c, piece, player\)  [Algorithm: DFS]) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 468.78 123.10 Tm (game.py: lines 40-59) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 98.90 Tm (This is where Depth-First Search \(DFS\) lives. In Checkers, if you jump an enemy and can jump another) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 84.40 Tm (enemy right away from the landing square, you MUST keep jumping in the same turn. Sometimes a piece) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 69.90 Tm (can even split left or right into two different jump chains.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 2 of 10) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 6662 >>
+stream
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 728.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 728.00 Tm (Step 1: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 111.55 728.00 Tm (Check every allowed diagonal \(dr, dc\). The square next door \(mr, mc\) is the jumped square; two) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 713.80 Tm (steps away \(lr, lc\) is the landing square.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 695.60 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 695.60 Tm (Step 2: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 114.17 695.60 Tm (A jump is legal if landing is inside the board, middle has an enemy \(board[mr][mc] * player < 0\),) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 681.40 Tm (and landing is empty \(0\).) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 663.20 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 663.20 Tm (Step 3: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 114.17 663.20 Tm (Clone the board, erase the piece's old spot and the jumped enemy \(so you can never jump the) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 649.00 Tm (same enemy twice in a loop!\), and place the piece on the landing square.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 630.80 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 630.80 Tm (Step 4 \(Crowning Rule\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 194.18 630.80 Tm (Check if a regular piece just reached the promotion row. Under standard) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 616.60 Tm (American Checkers rules, getting crowned during a jump ends your turn immediately, so we set sub = []) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 602.40 Tm (and stop recursing.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 584.20 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 584.20 Tm (Step 5 \(DFS Recursion\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 196.70 584.20 Tm (Otherwise, call _jump_chains again from the landing square to find any) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 570.00 Tm (follow-up jumps. Prepend our current square and captured enemy to every returned chain. If no follow-up) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 555.80 Tm (jumps exist, this single jump is the end of the chain.) Tj ET
+q
+0.940 0.970 1.000 rg
+52.00 476.20 508.00 71.40 re
+f
+Q
+q
+0.140 0.400 0.680 rg
+52.00 476.20 3.50 71.40 re
+f
+Q
+BT /F2 10.0 Tf 0.140 0.400 0.680 rg 1 0 0 1 64.00 531.60 Tm (Why DFS here?) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 515.60 Tm (Because jump chains form a tree \(jump 1 -> jump 2a or jump 2b -> jump 3\). DFS naturally follows each) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 501.80 Tm (chain all the way down to the last possible landing square, so we only return complete, maximal capture) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 488.00 Tm (chains.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 443.20 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 449.70 Tm (get_legal_moves\(board, player\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 468.78 450.20 Tm (game.py: lines 62-78) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 426.00 Tm (Scans all 64 squares for pieces belonging to player and collects two separate lists: captures and steps) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 411.50 Tm (\(normal 1-square moves\). For each piece, it first runs _jump_chains. If ANY capture is found anywhere on) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 397.00 Tm (the board, it stops collecting normal steps, and at the end returns 'captures if captures else steps'. That one) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 382.50 Tm (line automatically enforces the official mandatory capture rule for both the human and the AI.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 347.20 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 353.70 Tm (apply_move\(board, move\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.91 354.20 Tm (game.py: lines 81-97) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 330.00 Tm (Executes a move on a cloned board and returns the new board. It grabs the piece at path[0] \(raising a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 315.50 Tm (ValueError if that square is somehow empty\), clears the start square, removes every enemy listed in) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 301.00 Tm (captured, crowns the piece to player * 2 if a regular piece landed on the promotion row, and places it at) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 286.50 Tm (path[-1].) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 251.20 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 257.70 Tm (count_pieces\(board\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 463.69 258.20 Tm (game.py: lines 100-103) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 234.00 Tm (Counts how many positive squares \(Red\) and negative squares \(Black\) remain on the board. Used by app.py) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 219.50 Tm (to show 'Red: 10 Black: 10' and by evaluate.py to verify the opening 12 vs 12 setup.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 184.20 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 190.70 Tm (check_winner\(board, next_player, quiet_plies=0\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 465.81 191.20 Tm (game.py: lines 106-112) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 167.00 Tm (Decides if the game is over before next_player moves. Returns 0 \(Draw\) if 80 half-turns have passed with no) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 152.50 Tm (capture or regular-piece move \(the 40-move rule that stops kings chasing forever\). Returns -next_player) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 138.00 Tm (\(opponent wins\) if next_player has zero legal moves \(either no pieces left or all pieces completely boxed in\).) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 123.50 Tm (Otherwise returns None \(game keeps going\).) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 3 of 10) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 7024 >>
+stream
+q
+0.133 0.251 0.420 rg
+52.00 688.00 508.00 44.00 re
+f
+Q
+BT /F2 13.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 714.00 Tm (FILE 2  |  ai.py - The Brain \(A* Search + Minimax + Alpha-Beta\)) Tj ET
+BT /F3 9.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 64.00 698.00 Tm (251 lines  |  Uses stdlib heapq, math, time  |  Both main AI components live here) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 667.80 Tm (ai.py is the heart of the project. It combines two different AI families from the course brief -- Heuristic) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 653.30 Tm (Pathfinding \(A* Search\) and Adversarial Game AI \(Minimax with Alpha-Beta Pruning\) -- so they actively) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 638.80 Tm (help each other instead of sitting apart.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 608.50 Tm (Why We Need ALL THREE Algorithms in ai.py) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 604.50 m 560.00 604.50 l S Q
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 586.50 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 586.50 Tm (Minimax: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 124.56 586.50 Tm (Looks ahead several turns assuming the opponent will play their sharpest replies against you.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 568.30 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 568.30 Tm (Alpha-Beta Pruning: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 178.54 568.30 Tm (A smart shortcut on Minimax that skips obviously bad branches, giving the EXACT) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 554.10 Tm (same answer while doing ~68% less work \(3x faster\).) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 535.90 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 535.90 Tm (A* Search: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 132.97 535.90 Tm (Acts like Google Maps for one piece. Shallow Minimax only sees 4-5 moves ahead, so in) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 521.70 Tm (endgames kings can wander aimlessly when no capture is within 4 moves. A* gives Minimax a) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 507.50 Tm (compass toward promotion and chasing down the enemy's last pieces, sorts good moves earlier, and) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 493.30 Tm (draws the green Hint route on screen.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 465.10 Tm (Every Function in ai.py Explained) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 461.10 m 560.00 461.10 l S Q
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 428.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 434.60 Tm (_is_threatened\(board, r, c, player, ignore_sq=None\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 486.98 435.10 Tm (ai.py: lines 19-31) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 410.90 Tm (Checks if standing on square \(r, c\) is dangerous. It looks at all 4 diagonal neighbors \(er, ec\). If an enemy) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 396.40 Tm (piece sits there, is allowed to move in our direction, AND the landing square directly behind us \(lr, lc\) is) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 381.90 Tm (empty, then that enemy could jump and capture us next turn -- so it returns True! The trick ignore_sq is the) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 367.40 Tm (square our piece is moving FROM: since our piece is leaving that square, it will become empty too, so an) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 352.90 Tm (enemy can land there!) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 317.60 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 324.10 Tm (astar_path\(board, start, player\)  [Algorithm: A* Search]) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 480.18 324.60 Tm (ai.py: lines 34-105) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 300.40 Tm (Think of A* as Google Maps for a single Checkers piece. Given a piece at start, it finds the cheapest route) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 285.90 Tm (to its strategic goal and returns \(path, total_cost, nodes_expanded\). It works in two modes:) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 265.60 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 265.60 Tm (Mode 1 - Regular Piece \(Man\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 225.16 265.60 Tm (Goal is reaching the promotion row \(row 0 for Red, row 7 for Black\). The) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 251.40 Tm (straight-line guess \(heuristic\) is h\(r, c\) = |r - goal_row| \(how many rows are left\).) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 233.20 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 233.20 Tm (Mode 2 - King: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 152.39 233.20 Tm (Goal is reaching any square diagonally next to an enemy piece \(ready to trap or attack\).) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 219.00 Tm (The guess is h\(r, c\) = minimum over all enemies of \(max\(|r - er|, |c - ec|\) - 1\), which is the smallest) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 204.80 Tm (number of diagonal steps needed to stand next to an enemy.) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 186.40 Tm (How A* assigns 'road tolls' \(step costs\) as it explores neighbors:) Tj ET
+q
+0.960 0.965 0.970 rg
+0.50 w 0.840 0.860 0.890 RG
+52.00 115.30 508.00 60.80 re
+B
+Q
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 162.10 Tm (Safe empty square         -> cost = 1   \(clear highway\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 149.90 Tm (Threatened empty square   -> cost = 3   \(danger zone: enemy can jump you there\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 137.70 Tm (Enemy sitting on square   -> cost = 5   \(roadblock: needs a trade/breakthrough; pawns only\)) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 125.50 Tm (Friendly piece on square  -> SKIP       \(solid wall: you cannot walk through teammates\)) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 97.10 Tm (How the loop actually runs: A* puts squares into Python's heapq min-heap sorted by f = g + h, where g is) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 82.60 Tm (the cost paid so far and h is the estimated cost left. Each step pops the square with the smallest f. If it) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 68.10 Tm (reached the goal, it walks backward through the parent dictionary to rebuild the winning path and returns it. If) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 4 of 10) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 8392 >>
+stream
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 727.80 Tm (the heap empties with no route \(completely boxed in by your own pieces\), it returns \(None, inf, expanded\).) Tj ET
+q
+0.940 0.970 1.000 rg
+52.00 646.10 508.00 71.40 re
+f
+Q
+q
+0.140 0.400 0.680 rg
+52.00 646.10 3.50 71.40 re
+f
+Q
+BT /F2 10.0 Tf 0.140 0.400 0.680 rg 1 0 0 1 64.00 701.50 Tm (Why is our heuristic 'admissible' \(guaranteed optimal\)?) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 685.50 Tm (Every single diagonal move reduces row distance \(or Chebyshev distance for a king\) by AT MOST 1, and) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 671.70 Tm (every move costs AT LEAST 1. That means h never guesses higher than the true remaining cost. In AI) Tj ET
+BT /F1 9.8 Tf 0.140 0.170 0.210 rg 1 0 0 1 64.00 657.90 Tm (theory, an admissible heuristic guarantees A* always finds the true cheapest path.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 613.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 619.60 Tm (evaluate\(board, use_astar=True\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 477.62 620.10 Tm (ai.py: lines 108-142) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 595.90 Tm (The 'scoreboard' function called at the bottom of the Minimax tree. It scans all 64 squares and returns one) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 581.40 Tm (number: positive means Red \(you\) is winning, negative means Black \(AI\) is winning, 0 means tied.) Tj ET
+q
+0.133 0.251 0.420 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 535.10 504.00 36.00 re
+B
+Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 58.00 557.90 Tm (Feature) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 571.10 m 170.00 535.10 l S Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 176.00 557.90 Tm (Points Added /) Tj ET
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 176.00 544.90 Tm (Subtracted) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 571.10 m 298.00 535.10 l S Q
+BT /F2 9.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 304.00 557.90 Tm (Why It Matters in Checkers) Tj ET
+q
+1.000 1.000 1.000 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 512.10 504.00 23.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 521.90 Tm (Regular Man) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 535.10 m 170.00 512.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 521.90 Tm (+/- 100) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 535.10 m 298.00 512.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 521.90 Tm (Base value of having a piece on the board.) Tj ET
+q
+0.965 0.975 0.990 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 476.10 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 498.90 Tm (King) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 512.10 m 170.00 476.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 498.90 Tm (+/- 180) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 512.10 m 298.00 476.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 498.90 Tm (Kings move backward too, making them almost twice as) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 485.90 Tm (strong.) Tj ET
+q
+1.000 1.000 1.000 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 453.10 504.00 23.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 462.90 Tm (Forward Progress) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 476.10 m 170.00 453.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 462.90 Tm (+/- 4 per row moved) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 476.10 m 298.00 453.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 462.90 Tm (Encourages regular pieces to march toward the king row.) Tj ET
+q
+0.965 0.975 0.990 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 417.10 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 439.90 Tm (Center Control) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 453.10 m 170.00 417.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 439.90 Tm (+/- 6 \(rows/cols 2..5\)) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 453.10 m 298.00 417.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 439.90 Tm (Center pieces have more escape routes and attack angles) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 426.90 Tm (than edge pieces.) Tj ET
+q
+1.000 1.000 1.000 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 381.10 504.00 36.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 403.90 Tm (Back-Row Guard) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 417.10 m 170.00 381.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 403.90 Tm (+/- 12 \(home row men\)) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 417.10 m 298.00 381.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 403.90 Tm (Keeps defenders on your home row so the enemy can't) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 390.90 Tm (easily crown kings.) Tj ET
+q
+0.965 0.975 0.990 rg
+0.45 w 0.780 0.810 0.850 RG
+52.00 332.10 504.00 49.00 re
+B
+Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 367.90 Tm (Endgame A* Bonus \(<=6) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 58.00 354.90 Tm (pieces\)) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 170.00 381.10 m 170.00 332.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 176.00 367.90 Tm (+/- \(14 - cost\) * 3) Tj ET
+q 0.40 w 0.820 0.850 0.880 RG 298.00 381.10 m 298.00 332.10 l S Q
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 367.90 Tm (Rewards clear promotion paths and pulls winning kings) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 354.90 Tm (toward enemy pieces \(losing kings skip this so they don't) Tj ET
+BT /F1 9.2 Tf 0.140 0.160 0.190 rg 1 0 0 1 304.00 341.90 Tm (walk into traps!\).) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 299.10 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 305.60 Tm (_order_moves\(board, moves, player\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 477.62 306.10 Tm (ai.py: lines 145-157) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 281.90 Tm (Alpha-Beta Pruning cuts WAY more branches when the best moves are checked first. Before searching at) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 267.40 Tm (the root, _order_moves puts every capture move first \(biggest multi-jumps first\), and sorts quiet moves by) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 252.90 Tm (their A* path cost after moving. That way, aggressive captures and moves opening clean lanes toward) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 238.40 Tm (promotion get searched first.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 203.10 508.00 21.00 re
+B
+Q
+BT /F4 8.2 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 209.60 Tm (_minimax\(board, depth, player, alpha, beta, use_alpha_beta, use_astar, stats\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 477.62 210.10 Tm (ai.py: lines 160-196) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 185.90 Tm (This recursive function implements both Minimax and Alpha-Beta Pruning \(controlled by the use_alpha_beta) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 171.40 Tm (switch so evaluate.py can compare them side by side!\). Here is what happens at every call:) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 151.10 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 151.10 Tm (1. Count the node: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 164.57 151.10 Tm (Adds 1 to stats['nodes'] so we can report exactly how many board states were) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 136.90 Tm (inspected.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 118.70 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 118.70 Tm (2. Check game over: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 178.64 118.70 Tm (Gets legal moves. If none exist, player lost! Returns -\(10000 + depth\) if Red lost, or) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 104.50 Tm (+\(10000 + depth\) if Black lost. Adding depth makes the AI prefer WINNING SOONER \(higher depth left =) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 90.30 Tm (bigger reward\) and losing LATER.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 5 of 10) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 6514 >>
+stream
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 728.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 728.00 Tm (3. Stop at depth 0: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 167.72 728.00 Tm (When depth hits 0, we stopped looking ahead, so call evaluate\(board\) to score the) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 713.80 Tm (board.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 695.60 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 695.60 Tm (4. Maximize \(Red\) or Minimize \(Black\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 267.47 695.60 Tm (Loops through each legal move, calls _minimax\(next_board,) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 681.40 Tm (depth - 1, -player, ...\), and keeps the highest score for Red or lowest score for Black.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 663.20 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 663.20 Tm (5. Alpha-Beta Cutoff: ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 182.21 663.20 Tm (alpha remembers the best score Red is already guaranteed somewhere higher in) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 649.00 Tm (the tree; beta remembers the best score Black is already guaranteed. The moment beta <= alpha, this) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 634.80 Tm (branch can NEVER beat what was already found, so 'break' immediately skips all remaining moves in) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 620.60 Tm (this branch!) Tj ET
+q
+0.960 0.965 0.970 rg
+0.50 w 0.840 0.860 0.890 RG
+52.00 539.40 508.00 73.00 re
+B
+Q
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 598.40 Tm (Toy example of Alpha-Beta pruning:) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 586.20 Tm (  Red already found Move A -> guarantees Red at least +20  \(so alpha = +20\).) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 574.00 Tm (  Now Red checks Move B. Black's very first reply drops the score to -50 \(beta = -50\).) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 561.80 Tm (  Since beta \(-50\) <= alpha \(+20\), Red will NEVER pick Move B anyway!) Tj ET
+BT /F4 8.7 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 549.60 Tm (  Alpha-Beta hits 'break' and skips checking Black's other 5 replies to Move B.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 506.40 508.00 21.00 re
+B
+Q
+BT /F4 8.2 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 512.90 Tm (choose_move\(board, player, depth=4, use_alpha_beta=True, use_astar=True\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 477.62 513.40 Tm (ai.py: lines 199-251) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 489.20 Tm (The main entry point that app.py and evaluate.py call. It starts a timer, fetches legal moves, sorts them with) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 474.70 Tm (_order_moves \(if use_astar is True\), runs _minimax on each candidate move while updating alpha/beta at) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 460.20 Tm (the root, and tracks which move got the best score. Finally, it runs astar_path once on the chosen move's) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 445.70 Tm (landing piece so it can return both best_move and a stats dictionary containing score, nodes, elapsed_ms,) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 431.20 Tm (astar_path, astar_cost, and astar_nodes.) Tj ET
+q
+0.133 0.251 0.420 rg
+52.00 370.90 508.00 44.00 re
+f
+Q
+BT /F2 13.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 396.90 Tm (FILE 3  |  app.py - The Face \(Tkinter Desktop Window\)) Tj ET
+BT /F3 9.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 64.00 380.90 Tm (199 lines  |  Uses stdlib tkinter & math  |  Interactive board + Hint visualizer) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 350.70 Tm (app.py turns the text-based board numbers in game.py into a clickable wooden checkerboard window. It) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 336.20 Tm (uses Tkinter \(Python's built-in GUI library\), so there is nothing to install. Constants at the top set each) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 321.70 Tm (square to CELL = 64 pixels \(making a 512x512 board\), pick classic cream/brown square colors, and map the) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 307.20 Tm (dropdown labels Easy / Medium / Hard to search depths 2 / 4 / 5.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 276.90 Tm (Every Method of CheckersApp in app.py Explained) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 272.90 m 560.00 272.90 l S Q
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 239.90 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 246.40 Tm (__init__\(self, root\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 475.93 246.90 Tm (app.py: lines 23-46) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 222.70 Tm (Builds the window layout from top to bottom: a top toolbar with the difficulty dropdown \(default Medium) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 208.20 Tm (Depth 4\), the 'Hint \(A* + AB\)' button, and the 'New Game' button; the 512x512 Canvas with left-click bound) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 193.70 Tm (to on_click; and two text labels at the bottom \(bold game status + gray AI stats\). Then calls reset\(\) to start a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 179.20 Tm (fresh match.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 143.90 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 150.40 Tm (reset\(self\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 475.93 150.90 Tm (app.py: lines 48-63) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 126.70 Tm (Restarts the match cleanly. Importantly, if an AI move timer \(_pending_ai\) was queued up, it cancels it with) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 112.20 Tm (root.after_cancel so the old AI turn cannot accidentally fire on the new board. Resets the board, turn=RED,) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 97.70 Tm (quiet_plies=0, clears selections and hint arrows, and redraws everything.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 6 of 10) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 6926 >>
+stream
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 713.00 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 719.50 Tm (_depth\(self\)  and  _center\(self, r, c\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 475.93 720.00 Tm (app.py: lines 65-69) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 695.80 Tm (Two tiny one-line helpers: _depth converts the dropdown text like 'Hard \(Depth 5\)' into the integer 5; _center) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 681.30 Tm (converts a board coordinate \(row, col\) into the exact \(x, y\) pixel center of that 64x64 square so circles, 'K') Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 666.80 Tm (labels, and hint arrows line up neatly in the middle of each tile.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 631.50 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 638.00 Tm (_update_status\(self\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 478.05 638.50 Tm (app.py: lines 71-84) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 614.30 Tm (Calls check_winner from game.py. If someone won or hit the 40-move draw, sets game_over = True and) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 599.80 Tm (displays the result. Otherwise counts Red/Black pieces and updates the bold status line -- including a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 585.30 Tm (helpful '\(capture mandatory!\)' warning whenever Red has a forced jump so the player knows why normal) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 570.80 Tm (pieces won't select.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 535.50 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 542.00 Tm (_draw\(self\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 473.38 542.50 Tm (app.py: lines 86-130) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 518.30 Tm (Wipes the canvas clean \(c.delete\('all'\)\) and repaints the whole board in 5 crisp layers from bottom to top:) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 498.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 498.00 Tm (Layer 1 \(Grid\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 147.67 498.00 Tm (64 alternating cream and brown squares.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 479.80 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 479.80 Tm (Layer 2 \(Highlights\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 178.12 479.80 Tm (Blue border boxes around the start and end squares of the last move; yellow box) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 465.60 Tm (around the piece you currently clicked.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 447.40 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 447.40 Tm (Layer 3 \(Pieces\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 162.89 447.40 Tm (Red and Black circles with thin rims, plus a bold gold 'K' drawn in the center of any) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 433.20 Tm (king.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 415.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 415.00 Tm (Layer 4 \(Legal Dots\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 182.21 415.00 Tm (Small green circles on every legal destination square for your selected Red piece.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 396.80 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 396.80 Tm (Layer 5 \(Hint Overlay\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 188.51 396.80 Tm (If Hint was pressed, draws a thick gold arrow along Alpha-Beta's recommended) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 382.60 Tm (move and a dashed green arrow along A*'s shortest path to promotion or enemy pursuit.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 349.40 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 355.90 Tm (_apply_and_advance\(self, move\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.82 356.40 Tm (app.py: lines 132-143) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 332.20 Tm (Shared helper used after BOTH your move and the AI's move. Applies the move to self.board, updates) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 317.70 Tm (quiet_plies \(resets to 0 if there was a capture or a regular pawn moved; adds 1 if a king just wandered\),) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 303.20 Tm (saves last_move, clears selection and hint arrows, flips self.turn = -self.turn, and refreshes the status and) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 288.70 Tm (canvas.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 253.40 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 259.90 Tm (on_click\(self, event\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.82 260.40 Tm (app.py: lines 145-164) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 236.20 Tm (Runs whenever you left-click the board. First it blocks clicks if the AI is busy, the game is over, or it is not) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 221.70 Tm (Red's turn. Next it converts mouse pixels to board squares via event.y // 64 and event.x // 64. If you) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 207.20 Tm (already selected a piece and clicked one of its green target squares, it executes your move, sets busy =) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 192.70 Tm (True, and schedules _ai_turn 120 ms later using root.after\(120, self._ai_turn\). Why the tiny 120 ms pause? So) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 178.20 Tm (Tkinter finishes painting YOUR move on screen before the AI starts thinking! If you clicked a different Red) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 163.70 Tm (piece with legal moves, it selects that piece instead.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 128.40 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 134.90 Tm (_ai_turn\(self\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.82 135.40 Tm (app.py: lines 166-178) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 111.20 Tm (Calls choose_move\(self.board, BLACK, depth=self._depth\(\)\) to let the AI pick its reply, clears busy, formats) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 96.70 Tm (the bottom stats bar \('AI: 323 nodes | 14 ms | A* path cost: 12 \(10 nodes\)'\), and plays Black's move.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 7 of 10) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 7098 >>
+stream
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 713.00 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 719.50 Tm (show_hint\(self\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 470.82 720.00 Tm (app.py: lines 180-193) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 695.80 Tm (Triggered by the 'Hint \(A* + AB\)' button during your turn. It secretly runs choose_move for RED \(you!\) at the) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 681.30 Tm (chosen depth, stores the recommended move in self.hint_move and its A* continuation in self.hint_astar,) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 666.80 Tm (updates the stats label, and calls _draw\(\) to display both arrows on the board.) Tj ET
+q
+0.133 0.251 0.420 rg
+52.00 606.50 508.00 44.00 re
+f
+Q
+BT /F2 13.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 632.50 Tm (FILE 4  |  evaluate.py - The Report Card \(Tests & Benchmarks\)) Tj ET
+BT /F3 9.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 64.00 616.50 Tm (206 lines  |  Uses stdlib math, random, time  |  Reproduces all report metrics) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 586.30 Tm (evaluate.py is not needed to play the game, but it is essential for the AI Lab grading rubric. Running 'python) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 571.80 Tm (evaluate.py' proves our rules and algorithms have no silent bugs, then prints exact numbers for pruning, A*) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 557.30 Tm (speed/cost, and Win/Loss/Draw matches.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 527.00 Tm (Every Function in evaluate.py Explained) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 523.00 m 560.00 523.00 l S Q
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 490.00 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 496.50 Tm (_empty_board\(\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 458.93 497.00 Tm (evaluate.py: lines 21-22) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 472.80 Tm (Creates an all-zero 8x8 board so tests can drop 2 or 3 pieces onto exact squares and test one rule cleanly) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 458.30 Tm (without 24 pieces getting in the way.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 423.00 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 429.50 Tm (run_tests\(\)  [7 Automated Self-Checks]) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 456.80 430.00 Tm (evaluate.py: lines 25-89) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 405.80 Tm (Uses Python assert statements \(if any check fails, Python immediately stops and screams\). All 7 checks:) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 385.50 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 385.50 Tm (Test 1 \(Opening Setup\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 191.13 385.50 Tm (Confirms initial_board has 12 Red, 12 Black, and exactly 7 legal opening moves) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 371.30 Tm (for Red.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 353.10 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 353.10 Tm (Test 2 \(Mandatory Capture\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 213.19 353.10 Tm (Places one Red piece that can jump and another Red piece that can only) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 338.90 Tm (walk; asserts ONLY the jump is returned.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 320.70 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 320.70 Tm (Test 3 \(DFS Double-Jump\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 215.39 320.70 Tm (Sets up two Black pieces in a zigzag; asserts DFS chains both jumps into) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 306.50 Tm (a single 3-square move capturing both.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 288.30 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 288.30 Tm (Test 4 \(Crowning Stops Jump\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 230.72 288.30 Tm (Places a Red man jumping onto row 0 with another Black piece waiting) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 274.10 Tm (behind; asserts the jump stops at row 0 and turns into a Red King.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 255.90 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 255.90 Tm (Test 5 \(A* Safety & Blocking\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 228.20 255.90 Tm (Checks that A* dodges a square threatened by Black \(taking the safe) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 241.70 Tm (cost-3 lane instead\), and returns \(None, inf\) when boxed in by friendly pieces.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 223.50 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 223.50 Tm (Test 6 \(A* King Pursuit\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 198.91 223.50 Tm (Places a Red King at \(7,0\) and Black King at \(2,5\); asserts A* finds a path) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 209.30 Tm (landing diagonally adjacent to the Black King.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 191.10 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 191.10 Tm (Test 7 \(Minimax == Alpha-Beta Proof\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 266.42 191.10 Tm (Runs BOTH plain Minimax and Alpha-Beta Pruning on the) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 176.90 Tm (exact same midgame board at depth 4 and asserts they return the EXACT same score while Alpha-Beta) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 162.70 Tm (inspects strictly fewer nodes.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 129.50 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 136.00 Tm (_play_match\(red_fn, black_fn, rng, random_opening_plies=2\)) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 456.38 136.50 Tm (evaluate.py: lines 92-118) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 112.30 Tm (Pits two AI functions against each other in a full automated Checkers game until check_winner reports a) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 97.80 Tm (win, loss, or 40-move draw, returning \(winner, total_plies\). Why does it play 2 random opening half-turns) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 83.30 Tm (first? Because Minimax is 100% deterministic -- without tiny random opening variety, playing 6 AI-vs-AI) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 68.80 Tm (games would just replay the exact same game 6 times! Using random.Random\(42\) makes the variety 100%) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 8 of 10) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 6306 >>
+stream
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 727.80 Tm (reproducible.) Tj ET
+q
+0.920 0.950 0.980 rg
+0.50 w 0.760 0.830 0.910 RG
+52.00 692.50 508.00 21.00 re
+B
+Q
+BT /F4 9.5 Tf 0.080 0.180 0.340 rg 1 0 0 1 60.00 699.00 Tm (run_benchmarks\(\)  [3 Rubric Experiments]) Tj ET
+BT /F1 8.5 Tf 0.380 0.440 0.520 rg 1 0 0 1 453.82 699.50 Tm (evaluate.py: lines 121-201) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 675.30 Tm (Runs and prints three clean benchmark sections straight to your terminal:) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 655.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 655.00 Tm (Experiment 1 \(Minimax vs. Alpha-Beta at Depth 5\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 323.01 655.00 Tm (Compares Plain Minimax \(2,521 nodes, 107.9 ms\),) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 640.80 Tm (Alpha-Beta \(798 nodes, 34.8 ms, 68.3% pruned\), and Alpha-Beta + A* ordering \(813 nodes, 35.4 ms\) on) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 626.60 Tm (the same midgame board -- all scoring 18.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 608.40 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 608.40 Tm (Experiment 2 \(A* Metrics on 4 Boards\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 268.10 608.40 Tm (Measures steps, cost, nodes expanded, and time \(all < 0.25) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 594.20 Tm (ms\) for clear pawn, threat detour, king chase around a blocker, and blocked pawn.) Tj ET
+BT /F2 10.0 Tf 0.140 0.300 0.520 rg 1 0 0 1 66.00 576.00 Tm (-) Tj ET
+BT /F2 10.0 Tf 0.100 0.140 0.200 rg 1 0 0 1 76.00 576.00 Tm (Experiment 3 \(Win / Loss / Draw Tournament\): ) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 307.69 576.00 Tm (Plays 10 games of Depth-3 AI vs. Random) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 561.80 Tm (\(10W-0L-0D, avg 52 plies\) and 6 games of Depth-4 AB+A* vs. Depth-2 Minimax without A* \(5W-0L-1D,) Tj ET
+BT /F1 10.0 Tf 0.150 0.170 0.200 rg 1 0 0 1 76.00 547.60 Tm (avg 91.5 plies\).) Tj ET
+q
+0.133 0.251 0.420 rg
+52.00 489.40 508.00 44.00 re
+f
+Q
+BT /F2 13.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 515.40 Tm (FILE 5  |  requirements.txt & Viva Quick-Answer Sheet) Tj ET
+BT /F3 9.5 Tf 0.840 0.900 0.970 rg 1 0 0 1 64.00 499.40 Tm (Zero pip installs needed  |  Ready-to-speak answers for likely viva questions) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 459.40 Tm (What requirements.txt Does) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 455.40 m 560.00 455.40 l S Q
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 437.20 Tm (requirements.txt normally lists external libraries to install via pip. Because our whole Checkers project uses) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 422.70 Tm (ONLY Python 3's built-in standard library \(tkinter, heapq, math, random, time\), requirements.txt holds) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 408.20 Tm (comment lines stating no third-party packages are needed \(plus a note that minimal Linux setups install Tk) Tj ET
+BT /F1 10.2 Tf 0.130 0.150 0.180 rg 1 0 0 1 52.00 393.70 Tm (with 'sudo apt install python3-tk'\). Running 'pip install -r requirements.txt' succeeds cleanly with 0 errors.) Tj ET
+BT /F2 12.0 Tf 0.106 0.212 0.365 rg 1 0 0 1 52.00 363.40 Tm (Viva Cheat Sheet: 8 Questions Instructors Love to Ask) Tj ET
+q 0.70 w 0.800 0.850 0.910 RG 52.00 359.40 m 560.00 359.40 l S Q
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 341.40 Tm (Q1: What two AI components did you integrate?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 326.10 Tm (Minimax with Alpha-Beta Pruning \(Game AI\) and A* Search \(Heuristic Pathfinding\), plus DFS for multi-jump) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 312.50 Tm (chains. A* is integrated into root move ordering, endgame board evaluation \(<=6 pieces\), and the GUI Hint) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 298.90 Tm (overlay.) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 278.10 Tm (Q2: Why didn't you just use Minimax without Alpha-Beta?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 262.80 Tm (Plain Minimax expands wasted branches. Alpha-Beta guarantees the exact same optimal score \(verified in) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 249.20 Tm (Test 7\) while cutting 68.3% of nodes and running ~3x faster at depth 5.) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 228.40 Tm (Q3: Why did you add A* Search to a board game?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 213.10 Tm (Shallow Minimax goes blind in low-piece endgames when no capture is within 4 moves, causing kings to) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 199.50 Tm (wander until a 40-move draw. A* computes threat-aware paths to promotion and enemy pursuit, turning) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 185.90 Tm (draws into wins \(from 3W-3D up to 5W-1D\).) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 165.10 Tm (Q4: Prove your A* heuristic is admissible.) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 149.80 Tm (Each diagonal move costs at least 1 and reduces row distance \(for pawns\) or Chebyshev distance \(for kings\)) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 136.20 Tm (by at most 1. So h\(n\) can never overestimate the true remaining cost, guaranteeing A* finds the optimal path.) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 115.40 Tm (Q5: Why does an enemy square cost 5 in pawn A* instead of blocking it?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 100.10 Tm (In the opening, Black's back row is full of pieces. Treating enemies as solid walls made A* say 'blocked' on) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 86.50 Tm (move 1. Giving enemy squares a breakthrough cost of 5 lets A* still pick the safest, least-crowded lane from) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 72.90 Tm (turn 1.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 9 of 10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1674 >>
+stream
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 728.00 Tm (Q6: Why do you skip A* king pursuit when a king is losing?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 712.70 Tm (In evaluate\(\), if a side is behind in material \(material * sign < 0\), chasing the enemy king would make the) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 699.10 Tm (weaker king walk straight into a trap! Only the ahead/tied side gets the chase bonus.) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 678.30 Tm (Q7: Why does app.py use root.after\(120, self._ai_turn\)?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 663.00 Tm (If the AI ran immediately inside on_click, Tkinter wouldn't redraw the screen until the AI finished thinking, so) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 649.40 Tm (your move and the AI's move would flash at the same instant. Waiting 120 ms lets your move appear cleanly) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 635.80 Tm (first.) Tj ET
+BT /F2 10.0 Tf 0.100 0.210 0.360 rg 1 0 0 1 60.00 615.00 Tm (Q8: What is one real limitation of your AI?) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 599.70 Tm (Fixed search depth without a transposition table or quiescence search \(horizon effect\), and A* plans on a) Tj ET
+BT /F1 9.8 Tf 0.150 0.170 0.200 rg 1 0 0 1 70.00 586.10 Tm (static board snapshot while Minimax handles opponent replies.) Tj ET
+q 0.5 w 0.80 0.83 0.87 RG 52.00 38.00 m 560.00 38.00 l S Q
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 52.00 25.00 Tm (Checkers AI - Complete File-by-File Code Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.49 0.55 rg 1 0 0 1 508.00 25.00 Tm (Page 10 of 10) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 25 0 R >>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000187 00000 n 
+0000000284 00000 n 
+0000000386 00000 n 
+0000000491 00000 n 
+0000000586 00000 n 
+0000008052 00000 n 
+0000008208 00000 n 
+0000014598 00000 n 
+0000014755 00000 n 
+0000021470 00000 n 
+0000021628 00000 n 
+0000028705 00000 n 
+0000028863 00000 n 
+0000037308 00000 n 
+0000037466 00000 n 
+0000044033 00000 n 
+0000044191 00000 n 
+0000051170 00000 n 
+0000051328 00000 n 
+0000058479 00000 n 
+0000058637 00000 n 
+0000064996 00000 n 
+0000065154 00000 n 
+0000066881 00000 n 
+trailer
+<< /Size 27 /Root 1 0 R >>
+startxref
+67039
+%%EOF
